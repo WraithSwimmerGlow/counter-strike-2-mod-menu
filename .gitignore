@@ -1,0 +1,8 @@
+# m7yd-69c42e
+node_modules/
+*.lock.bak
+*.out
+*.user
+*.log
+bin/
+# dxvu-c7c4
