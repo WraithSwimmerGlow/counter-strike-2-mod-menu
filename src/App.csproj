@@ -1,0 +1,8 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net7.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <AssemblyName>counter-strike-2-notes</AssemblyName>
+  </PropertyGroup>
+</Project>
+# 2356-b570
